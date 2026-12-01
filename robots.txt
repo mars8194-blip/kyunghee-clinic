@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# 네이버 서치어드바이저 (Search Advisor)
+User-agent: Yeti
+Allow: /
+
+Sitemap: https://mars8194-blip.github.io/kyunghee-clinic/sitemap.xml
