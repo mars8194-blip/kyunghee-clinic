@@ -1,4 +1,27 @@
+# 경산경희한의원 — 검색엔진 및 AI 검색 봇 허용
 User-agent: *
+Allow: /
+
+# OpenAI (SearchGPT / ChatGPT)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+# Google
+User-agent: Googlebot
+Allow: /
+
+# Bing (Copilot)
+User-agent: Bingbot
 Allow: /
 
 # 네이버 서치어드바이저 (Search Advisor)

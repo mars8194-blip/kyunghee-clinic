@@ -1739,3 +1739,97 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 8px); }
   .dept:hover,
   .specialty:hover { transform: none; }
 }
+
+/* ---------- FAQ ---------- */
+.faq-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  align-items: start;
+}
+.faq-item {
+  padding: 0 24px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+.faq-item:hover { border-color: #d9cbaa; }
+.faq-item[open] {
+  border-color: var(--gold);
+  box-shadow: 0 8px 24px rgba(22, 56, 42, .07);
+}
+.faq-item summary {
+  position: relative;
+  display: block;
+  padding: 21px 38px 21px 30px;
+  cursor: pointer;
+  list-style: none;
+  font-family: var(--sans);
+  font-size: 15.5px;
+  font-weight: 700;
+  line-height: 1.6;
+  letter-spacing: -0.01em;
+  color: var(--green-900);
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::before {
+  content: "Q";
+  position: absolute;
+  left: 0;
+  top: 21px;
+  font-family: var(--serif);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.6;
+  color: var(--gold-dark);
+}
+.faq-item summary::after {
+  content: "";
+  position: absolute;
+  right: 4px;
+  top: 50%;
+  width: 9px;
+  height: 9px;
+  margin-top: -7px;
+  border-right: 2px solid var(--gold-dark);
+  border-bottom: 2px solid var(--gold-dark);
+  transform: rotate(45deg);
+  transition: transform .2s ease, margin-top .2s ease;
+}
+.faq-item[open] summary::after {
+  margin-top: -3px;
+  transform: rotate(-135deg);
+}
+.faq-body {
+  margin: 0 0 22px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+.faq-body p {
+  font-size: 14.5px;
+  line-height: 1.9;
+  color: #4c5a53;
+}
+.faq-body p b { color: var(--green-800); }
+.faq-foot {
+  margin-top: 24px;
+  font-size: 13.5px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+.faq-foot a {
+  color: var(--green-800);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: var(--gold);
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 780px) {
+  .faq-grid { grid-template-columns: minmax(0, 1fr); }
+  .faq-item { padding: 0 20px; }
+  .faq-item summary { padding: 18px 34px 18px 26px; font-size: 15px; }
+  .faq-item summary::before { top: 18px; }
+  .faq-body p { font-size: 14px; }
+}
